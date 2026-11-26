@@ -41,7 +41,7 @@ def gerar_graficos():
     plt.ylim(0, max_val * 1.15)
 
     plt.xlabel('Taxa de Resfriamento (α)', fontsize=12)
-    plt.ylabel('Níveis Efetivos Médios (L)', fontsize=12)
+    plt.ylabel('Níveis Efetivos Médios (N níveis)', fontsize=12)
     plt.title('Crescimento Exponencial dos Níveis Térmicos por α', fontsize=14)
     plt.grid(axis='y', linestyle='--', alpha=0.7)
     plt.tight_layout()
